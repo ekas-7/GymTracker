@@ -18,7 +18,7 @@ enum Plans {
     // MARK: Six days
 
     private static let chestTricepsA = Workout(title: "Chest & Triceps A", exercises: [
-        .benchPress(3), .inclineDumbbellPress(3), .cableFly(2), .overheadExtension(3), .pushdown(3),
+        .benchPress(3), .inclineDumbbellPress(3), .pecDeckFly(2), .overheadExtension(3), .pushdown(3),
     ])
     private static let backBicepsA = Workout(title: "Back & Biceps A", exercises: [
         .pullUp(3), .chestSupportedRow(3), .backExtension(2), .facePull(3), .inclineCurl(3), .hammerCurl(2),
@@ -28,7 +28,7 @@ enum Plans {
         .shoulderPress(3), .lateralRaise(3), .cableCrunch(2),
     ])
     private static let chestTricepsB = Workout(title: "Chest & Triceps B", exercises: [
-        .inclineBarbellPress(3), .machineChestPress(3), .cableFly(2), .overheadExtension(3), .pushdown(3),
+        .inclineBarbellPress(3), .machineChestPress(3), .chestDip(3), .pecDeckFly(2), .overheadExtension(3), .pushdown(3),
     ])
     private static let backBicepsB = Workout(title: "Back & Biceps B", exercises: [
         .latPulldown(3), .cableRow(3), .shrug(2), .reverseFly(3), .preacherCurl(3), .reverseCurl(2),
@@ -41,7 +41,7 @@ enum Plans {
     // MARK: Four days
 
     private static let chestTriceps = Workout(title: "Chest & Triceps", exercises: [
-        .benchPress(4), .inclineDumbbellPress(4), .cableFly(3), .overheadExtension(3), .pushdown(3),
+        .benchPress(4), .inclineDumbbellPress(4), .chestDip(3), .pecDeckFly(3), .overheadExtension(3), .pushdown(3),
     ])
     private static let backBiceps = Workout(title: "Back & Biceps", exercises: [
         .pullUp(4), .chestSupportedRow(4), .latPulldown(3), .shrug(2), .inclineCurl(3), .hammerCurl(3),
@@ -62,7 +62,8 @@ private extension Exercise {
     static func inclineBarbellPress(_ sets: Int) -> Exercise { .init(name: "Incline Barbell Press", target: "Upper chest", sets: sets, reps: 6...10, videoURL: "https://www.youtube.com/watch?v=_aJHyS_JAaY") }
     static func inclineDumbbellPress(_ sets: Int) -> Exercise { .init(name: "Incline Dumbbell Press", target: "Upper chest", sets: sets, reps: 8...12, videoURL: "https://www.youtube.com/watch?v=OC7Qs_SAO2E") }
     static func machineChestPress(_ sets: Int) -> Exercise { .init(name: "Machine Chest Press", target: "Mid and lower chest", sets: sets, reps: 8...12, videoURL: "https://www.youtube.com/watch?v=B-zyH8OTlsg") }
-    static func cableFly(_ sets: Int) -> Exercise { .init(name: "Cable Fly", target: "Chest, stretched", sets: sets, reps: 10...15, videoURL: "https://www.youtube.com/watch?v=PF5SZoInBW0") }
+    static func chestDip(_ sets: Int) -> Exercise { .init(name: "Chest Dip", target: "Lower chest, triceps", sets: sets, reps: 6...10, videoURL: "https://www.youtube.com/watch?v=yN6Q1UI_xkE") }
+    static func pecDeckFly(_ sets: Int) -> Exercise { .init(name: "Pec Deck Fly", target: "Chest, stretched", sets: sets, reps: 10...15, videoURL: "https://www.youtube.com/watch?v=10hg4LAa7UQ") }
     static func overheadExtension(_ sets: Int) -> Exercise { .init(name: "Overhead Cable Extension", target: "Triceps long head", sets: sets, reps: 10...15, videoURL: "https://www.youtube.com/watch?v=hzALkeq748Y") }
     static func pushdown(_ sets: Int) -> Exercise { .init(name: "Triceps Pushdown", target: "Triceps side heads", sets: sets, reps: 10...15, videoURL: "https://www.youtube.com/watch?v=vPeQu_L-1n0") }
 

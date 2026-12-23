@@ -31,7 +31,8 @@ extension Exercise {
         switch name {
         case "Barbell Bench Press", "Incline Barbell Press", "Incline Dumbbell Press", "Machine Chest Press":
             ([.chest], [.frontDelts, .triceps])
-        case "Cable Fly": ([.chest], [.frontDelts])
+        case "Chest Dip": ([.chest, .triceps], [.frontDelts])
+        case "Pec Deck Fly": ([.chest], [.frontDelts])
         case "Overhead Cable Extension", "Triceps Pushdown": ([.triceps], [])
         case "Pull-Up", "Lat Pulldown": ([.lats], [.biceps, .upperBack])
         case "Chest-Supported Row", "Seated Cable Row": ([.upperBack, .lats], [.biceps, .rearDelts])
