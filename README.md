@@ -1,12 +1,15 @@
 # GymTracker
 
-A minimalist iPhone app (SwiftUI) for following a training split and tracking sets and reps.
+A minimalist iPhone app (SwiftUI, SwiftData) for following a training split and tracking sets and reps.
 
-Planned for the first version:
-
-- Today's workout with target sets and reps
+- Body-part split, switchable between 6 and 4 days a week
+- Today's workout with target sets and rep ranges
+- A 20-minute cardio finisher on training days
 - Weight and rep logging, with last session's numbers
-- A form video link for each exercise
+- Form videos that play inside the app
+- A front and back muscle diagram for each exercise
 - Progress history per lift
 
-Status: planning. No app code yet.
+Open `GymTracker.xcodeproj` in Xcode and run on an iPhone running iOS 18 or later.
+
+The plans live in `GymTracker/Plans.swift`.
