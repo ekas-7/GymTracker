@@ -33,6 +33,17 @@ struct ExerciseView: View {
 
     var body: some View {
         List {
+            if let animation = ExerciseAnimation.url(for: exercise) {
+                Section {
+                    ExerciseAnimation(url: animation)
+                        .frame(maxWidth: .infinity)
+                        .frame(height: 240)
+                        .listRowInsets(EdgeInsets())
+                        .listRowBackground(Color.white)
+                        .accessibilityLabel("\(exercise.name) animation")
+                }
+            }
+
             Section {
                 LabeledContent("Target", value: exercise.prescription)
                 LabeledContent("Focus", value: exercise.target)

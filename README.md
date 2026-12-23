@@ -13,3 +13,5 @@ A minimalist iPhone app (SwiftUI, SwiftData) for following a training split and 
 Open `GymTracker.xcodeproj` in Xcode and run on an iPhone running iOS 18 or later.
 
 The plans live in `GymTracker/Plans.swift`.
+
+Exercise animations are optional and not included. To show them, add licensed `.webp` files to `GymTracker/Animations/`, named after the exercise (`Pull-Up.webp`).

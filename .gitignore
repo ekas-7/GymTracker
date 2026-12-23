@@ -5,3 +5,6 @@ xcuserdata/
 *.xcuserstate
 .swiftpm/
 .build/
+
+# Licensed media: local testing only, never commit
+GymTracker/Animations/
