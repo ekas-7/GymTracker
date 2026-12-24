@@ -44,6 +44,7 @@ extension Exercise {
         case "Dumbbell Shoulder Press": ([.frontDelts], [.sideDelts, .triceps])
         case "Cable Lateral Raise": ([.sideDelts], [.traps])
         case "Reverse Pec Deck": ([.rearDelts], [.upperBack])
+        case "Barbell Back Squat": ([.quads, .glutes], [.adductors, .lowerBack])
         case "Hack Squat": ([.quads], [.glutes, .adductors])
         case "Bulgarian Split Squat": ([.quads, .glutes], [.adductors])
         case "Romanian Deadlift": ([.hamstrings, .glutes], [.lowerBack])

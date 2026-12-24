@@ -24,7 +24,7 @@ enum Plans {
         .pullUp(3), .chestSupportedRow(3), .backExtension(2), .facePull(3), .inclineCurl(3), .hammerCurl(2),
     ])
     private static let legsShouldersA = Workout(title: "Legs & Shoulders A", exercises: [
-        .hackSquat(3), .romanianDeadlift(3), .seatedLegCurl(2), .legExtension(2), .standingCalfRaise(3),
+        .backSquat(3), .hackSquat(3), .romanianDeadlift(3), .seatedLegCurl(2), .legExtension(2), .standingCalfRaise(3),
         .shoulderPress(3), .lateralRaise(3), .cableCrunch(2),
     ])
     private static let chestTricepsB = Workout(title: "Chest & Triceps B", exercises: [
@@ -34,7 +34,7 @@ enum Plans {
         .latPulldown(3), .cableRow(3), .shrug(2), .reverseFly(3), .preacherCurl(3), .reverseCurl(2),
     ])
     private static let legsShouldersB = Workout(title: "Legs & Shoulders B", exercises: [
-        .splitSquat(3), .hipThrust(3), .seatedLegCurl(3), .legExtension(2), .hipAbduction(2),
+        .backSquat(3), .splitSquat(3), .hipThrust(3), .seatedLegCurl(3), .legExtension(2), .hipAbduction(2),
         .smithCalfRaise(3), .lateralRaise(3), .hangingLegRaise(2),
     ])
 
@@ -47,7 +47,7 @@ enum Plans {
         .pullUp(4), .chestSupportedRow(4), .latPulldown(3), .shrug(2), .inclineCurl(3), .hammerCurl(3),
     ])
     private static let legs = Workout(title: "Legs & Abs", exercises: [
-        .hackSquat(4), .romanianDeadlift(3), .seatedLegCurl(3), .legExtension(3), .hipAbduction(2),
+        .backSquat(3), .hackSquat(4), .romanianDeadlift(3), .seatedLegCurl(3), .legExtension(3), .hipAbduction(2),
         .standingCalfRaise(4), .cableCrunch(3),
     ])
     private static let shouldersArms = Workout(title: "Shoulders & Arms", exercises: [
@@ -86,6 +86,7 @@ private extension Exercise {
     static func reverseFly(_ sets: Int) -> Exercise { .init(name: "Reverse Pec Deck", target: "Rear delts", sets: sets, reps: 12...20, videoURL: "https://www.youtube.com/watch?v=v0rJuhEa59c") }
 
     // Legs and core
+    static func backSquat(_ sets: Int) -> Exercise { .init(name: "Barbell Back Squat", target: "Quads, glutes", sets: sets, reps: 5...8, videoURL: "https://www.youtube.com/watch?v=bEv6CCg2BC8") }
     static func hackSquat(_ sets: Int) -> Exercise { .init(name: "Hack Squat", target: "Quads, glutes, adductors", sets: sets, reps: 6...10, videoURL: "https://www.youtube.com/watch?v=rYgNArpwE7E") }
     static func splitSquat(_ sets: Int) -> Exercise { .init(name: "Bulgarian Split Squat", target: "Quads, glutes", sets: sets, reps: 8...12, videoURL: "https://www.youtube.com/watch?v=2YhcpVkhrH4") }
     static func romanianDeadlift(_ sets: Int) -> Exercise { .init(name: "Romanian Deadlift", target: "Hamstrings, glutes", sets: sets, reps: 6...10, videoURL: "https://www.youtube.com/watch?v=_oyxCn2iSjU") }
